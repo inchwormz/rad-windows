@@ -116,6 +116,7 @@ Want to add something? See [Contributing](#contributing).
 - [Joplin](https://github.com/laurent22/joplin) - Note-taking with sync, encryption, and Markdown support. `AGPL-3.0`
 - [Logseq](https://github.com/logseq/logseq) - Knowledge base on local Markdown and Org-mode files. `AGPL-3.0`
 - [Notepads](https://github.com/0x7c13/Notepads) - Lightweight text editor with Markdown preview and tabs. `MIT`
+- [NotchNook Windows](https://notchnook.win/) - Places media controls, a file tray, timers, and notes in a panel at the top of the screen. `Paid`
 - [Obsidian](https://obsidian.md/) - Markdown knowledge base with graph view and plugin ecosystem.
 - [PeakFlow](https://github.com/inchwormz/peakflow-electron) - Seven tools from the system tray. Focus dimmer, clipboard manager, Pomodoro timer with webcam tracking, per-app volume mixer, meeting alerts, mic/cam check. `GPL-3.0`
 - [PowerToys](https://github.com/microsoft/PowerToys) - Microsoft's power user utilities. FancyZones, Color Picker, Text Extractor, Paste as Plain Text, and more. `MIT`
