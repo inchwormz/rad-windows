@@ -85,6 +85,7 @@ Want to add something? See [Contributing](#contributing).
 - [Blender](https://www.blender.org/) - 3D modeling, animation, sculpting, rendering, compositing. `GPL-2.0`
 - [GIMP](https://www.gimp.org/) - Image editor. `GPL-3.0`
 - [HandBrake](https://github.com/HandBrake/HandBrake) - Video transcoder with hardware acceleration and preset profiles. `GPL-2.0`
+- [ImageX Media Suite](https://profilehub-app.github.io/imagex/) - Free Windows media browser that combines local photo and video folders and media from supported profiles in a timeline.
 - [Inkscape](https://inkscape.org/) - Vector graphics editor. `GPL-2.0`
 - [Krita](https://github.com/KDE/krita) - Digital painting application with brush engine and animation tools. `GPL-3.0`
 - [mpv](https://github.com/mpv-player/mpv) - Minimalist video player with scripting and hardware decoding. `GPL-2.0`
