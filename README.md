@@ -87,6 +87,7 @@ Want to add something? See [Contributing](#contributing).
 - [HandBrake](https://github.com/HandBrake/HandBrake) - Video transcoder with hardware acceleration and preset profiles. `GPL-2.0`
 - [Inkscape](https://inkscape.org/) - Vector graphics editor. `GPL-2.0`
 - [Krita](https://github.com/KDE/krita) - Digital painting application with brush engine and animation tools. `GPL-3.0`
+- [Lightable](https://hidaydream.cloud/lightable/en/) - Photo viewer that opens JPG, HEIC and camera RAW files quickly, with star ratings and full-screen slideshows.
 - [mpv](https://github.com/mpv-player/mpv) - Minimalist video player with scripting and hardware decoding. `GPL-2.0`
 - [OBS Studio](https://github.com/obsproject/obs-studio) - Streaming and screen recording. `GPL-2.0`
 - [ShareX](https://github.com/ShareX/ShareX) - Screenshot tool with annotation, OCR, screen recording, and auto-upload. `GPL-3.0`
