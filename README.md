@@ -68,6 +68,7 @@ Want to add something? See [Contributing](#contributing).
 - [lazygit](https://github.com/jesseduffield/lazygit) - Terminal UI for Git commands. `MIT`
 - [Neovim](https://github.com/neovim/neovim) - Hyperextensible Vim-based text editor. `Apache-2.0`
 - [Visual Studio Code](https://github.com/microsoft/vscode) - Source code editor with extensions, debugging, and built-in Git. `MIT`
+- [Windows Setup Doctor](https://github.com/uniqueopensource/windowssetupdoctor) - Read-only diagnostics for Python, pip, Node.js, npm, and PATH on Windows. `MIT`
 - [WinMerge](https://github.com/WinMerge/winmerge) - Diff and merge tool for files and folders. `GPL-2.0`
 
 ## File Management
