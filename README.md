@@ -96,6 +96,7 @@ Want to add something? See [Contributing](#contributing).
 
 - [mRemoteNG](https://github.com/mRemoteNG/mRemoteNG) - Multi-protocol remote connections manager. RDP, SSH, VNC, and more. `GPL-2.0`
 - [PuTTY](https://www.putty.org/) - SSH, telnet, and serial console client.
+- [VPN Builder](https://github.com/NikiTea/vpn-builder) - Deploy BPB Worker Panel to Cloudflare Pages and configure a system proxy from a desktop wizard. `MIT`
 - [WireGuard](https://www.wireguard.com/) - Fast, modern VPN tunnel with minimal attack surface.
 - [Wireshark](https://www.wireshark.org/) - Network protocol analyzer. Captures and inspects packets in real time. `GPL-2.0`
 
