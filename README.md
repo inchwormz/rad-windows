@@ -133,6 +133,7 @@ Want to add something? See [Contributing](#contributing).
 
 ## System Utilities
 
+- [BatteryHub](https://github.com/BigTiger12688/BatteryHub) - Monitors battery levels for supported Bluetooth and 2.4 GHz peripherals in the Windows tray. `GPL-3.0-or-later`
 - [Bulk Crap Uninstaller](https://github.com/Klocman/Bulk-Crap-Uninstaller) - Uninstaller that finds and removes leftover files, registry entries, and services. `Apache-2.0`
 - [Chris Titus WinUtil](https://github.com/ChrisTitusTech/winutil) - Windows configuration tool for debloating, tweaks, and bulk app install. `MIT`
 - [CrystalDiskInfo](https://crystalmark.info/en/software/crystaldiskinfo/) - HDD/SSD health monitoring with S.M.A.R.T. data and temperature tracking.
